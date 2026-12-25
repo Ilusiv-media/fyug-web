@@ -1,6 +1,6 @@
 # The hosted-only build of Fyug whose MCP server this site serves.
 # Deploy Hosted Server changes this file; revert its commit to roll back.
 repository=Ilusiv-media/fyug-web
-version=2026.12.0
-sha256=fb16965b1784167910d38469b62f45f693027deae3000369cab3b641ec4f0694
-build=20261217171428-e555313
+version=2026.12.1
+sha256=fb90508142952fd660e56157c6812f29e6ec0cc93b319e70375d34ff83a4beb2
+build=20261225010253-1dfd5ba
