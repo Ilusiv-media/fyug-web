@@ -2,5 +2,5 @@
 # Deploy Hosted Server changes this file; revert its commit to roll back.
 repository=Ilusiv-media/fyug-web
 version=2027.1.0
-sha256=5a50ade4a24f5e64bae9016b56830d719f841fd637e82938bc445ff795513699
-build=20261231194350-cedaf29
+sha256=1f1091e3690249b0ac1a22867567b0cae7c7cf6d7b48beb106573ba539c99413
+build=20270102165857-8eae5d3
